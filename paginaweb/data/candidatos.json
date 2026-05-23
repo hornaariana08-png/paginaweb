@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "nombre": "Keiko Fujimori",
+    "partido": "Fuerza Popular",
+    "imagen": "assets/candidatos/keiko.jpg",
+
+    "info": "Candidata con amplia experiencia política y participación en varias elecciones presidenciales.",
+
+    "fortalezas": [
+      "Experiencia política",
+      "Reconocimiento nacional",
+      "Organización partidaria fuerte"
+    ],
+
+    "debilidades": [
+      "Alta desaprobación",
+      "Investigaciones judiciales",
+      "Polarización política"
+    ]
+  },
+
+  {
+    "id": 2,
+    "nombre": "Rafael López Aliaga",
+    "partido": "Renovación Popular",
+    "imagen": "assets/candidatos/lopez.jpg",
+
+    "info": "Empresario y político conservador con propuestas enfocadas en economía y seguridad.",
+
+    "fortalezas": [
+      "Experiencia empresarial",
+      "Discurso directo",
+      "Popularidad en Lima"
+    ],
+
+    "debilidades": [
+      "Comentarios polémicos",
+      "Posturas radicales",
+      "Críticas por confrontación"
+    ]
+  },
+
+  {
+    "id": 3,
+    "nombre": "Carlos Álvarez",
+    "partido": "País para Todos",
+    "imagen": "assets/candidatos/alvarez.jpg",
+
+    "info": "Actor y figura mediática que busca conectar con jóvenes y sectores populares.",
+
+    "fortalezas": ["Carisma", "Reconocimiento público", "Popularidad en redes"],
+
+    "debilidades": [
+      "Poca experiencia política",
+      "Falta de estructura partidaria",
+      "Propuestas poco claras"
+    ]
+  },
+
+  {
+    "id": 4,
+    "nombre": "Verónika Mendoza",
+    "partido": "Nuevo Perú",
+    "imagen": "assets/candidatos/veronika.jpg",
+
+    "info": "Política de izquierda con propuestas sociales y enfoque en igualdad.",
+
+    "fortalezas": [
+      "Experiencia congresal",
+      "Apoyo juvenil",
+      "Defensa de derechos sociales"
+    ],
+
+    "debilidades": [
+      "Críticas económicas",
+      "Polarización ideológica",
+      "Menor apoyo empresarial"
+    ]
+  },
+
+  {
+    "id": 5,
+    "nombre": "George Forsyth",
+    "partido": "Somos Perú",
+    "imagen": "assets/candidatos/forsyth.jpg",
+
+    "info": "Exalcalde y exdeportista con enfoque en seguridad ciudadana.",
+
+    "fortalezas": [
+      "Imagen renovadora",
+      "Popularidad mediática",
+      "Experiencia municipal"
+    ],
+
+    "debilidades": [
+      "Poca experiencia nacional",
+      "Críticas a gestión municipal",
+      "Propuestas generales"
+    ]
+  },
+
+  {
+    "id": 6,
+    "nombre": "Hernando de Soto",
+    "partido": "Avanza País",
+    "imagen": "assets/candidatos/desoto.jpg",
+
+    "info": "Economista reconocido internacionalmente por propuestas liberales.",
+
+    "fortalezas": [
+      "Prestigio internacional",
+      "Experiencia económica",
+      "Conocimiento técnico"
+    ],
+
+    "debilidades": [
+      "Desconexión con jóvenes",
+      "Edad avanzada",
+      "Campaña poco cercana"
+    ]
+  },
+
+  {
+    "id": 7,
+    "nombre": "Yonhy Lescano",
+    "partido": "Acción Popular",
+    "imagen": "assets/candidatos/lescano.jpg",
+
+    "info": "Político con experiencia parlamentaria y enfoque anticorrupción.",
+
+    "fortalezas": [
+      "Trayectoria política",
+      "Experiencia legislativa",
+      "Imagen anticorrupción"
+    ],
+
+    "debilidades": [
+      "Menor apoyo urbano",
+      "Campaña irregular",
+      "Poca presencia internacional"
+    ]
+  },
+
+  {
+    "id": 8,
+    "nombre": "Pedro Castillo",
+    "partido": "Perú Libre",
+    "imagen": "assets/candidatos/castillo.jpg",
+
+    "info": "Profesor rural y exdirigente sindical con discurso popular.",
+
+    "fortalezas": [
+      "Conexión con provincias",
+      "Apoyo sindical",
+      "Imagen popular"
+    ],
+
+    "debilidades": [
+      "Crisis políticas",
+      "Críticas económicas",
+      "Inexperiencia presidencial"
+    ]
+  },
+
+  {
+    "id": 9,
+    "nombre": "Julio Guzmán",
+    "partido": "Partido Morado",
+    "imagen": "assets/candidatos/guzman.jpg",
+
+    "info": "Economista con propuestas de modernización y transparencia.",
+
+    "fortalezas": ["Perfil técnico", "Propuestas modernas", "Apoyo juvenil"],
+
+    "debilidades": [
+      "Poca representación congresal",
+      "Campañas irregulares",
+      "Menor presencia nacional"
+    ]
+  },
+
+  {
+    "id": 10,
+    "nombre": "César Acuña",
+    "partido": "Alianza para el Progreso",
+    "imagen": "assets/candidatos/acuna.jpg",
+
+    "info": "Empresario y fundador universitario con experiencia regional.",
+
+    "fortalezas": [
+      "Recursos económicos",
+      "Experiencia regional",
+      "Presencia partidaria"
+    ],
+
+    "debilidades": [
+      "Cuestionamientos académicos",
+      "Imagen controversial",
+      "Críticas políticas"
+    ]
+  }
+]

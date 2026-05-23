@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #111;
+  color: white;
+  padding: 20px;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 40px;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #ccc;
+}
+
+/* BUSCADOR */
+
+.search-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+#searchInput {
+  width: 300px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+/* CARDS */
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e1e1e;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin-bottom: 10px;
+  color: gold;
+}
+
+.card-content p {
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+.card-content button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: gold;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-content button:hover {
+  background: orange;
+}
+
+/* DETALLE */
+
+.detail-section {
+  margin-top: 40px;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.detail-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: gold;
+}
+
+.detail-content {
+  text-align: center;
+}
+
+.detail-content img {
+  width: 250px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.detail-content h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+#detailParty {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+#detailInfo {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.fortalezas,
+.debilidades {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.fortalezas h4 {
+  color: lightgreen;
+  margin-bottom: 10px;
+}
+
+.debilidades h4 {
+  color: red;
+  margin-bottom: 10px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 30px;
+  }
+
+  #searchInput {
+    width: 100%;
+  }
+
+  .detail-content img {
+    width: 100%;
+  }
+}

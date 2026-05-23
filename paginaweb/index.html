@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elecciones 2026</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <h1>ELECCIONES 2026</h1>
+      <p>Conoce a los candidatos presidenciales</p>
+    </header>
+
+    <!-- BUSCADOR -->
+    <section class="search-section">
+      <input type="text" id="searchInput" placeholder="Buscar candidato..." />
+    </section>
+
+    <!-- CONTENEDOR DE CANDIDATOS -->
+    <main>
+      <div class="cards-container" id="cardsContainer">
+        <!-- Las cards se crearán desde JS -->
+      </div>
+    </main>
+
+    <!-- DETALLE DEL CANDIDATO -->
+    <section class="detail-section" id="detailSection">
+      <h2>Información del candidato</h2>
+
+      <div class="detail-content">
+        <img id="detailImage" src="" alt="" />
+
+        <h3 id="detailName"></h3>
+
+        <p id="detailParty"></p>
+
+        <p id="detailInfo"></p>
+
+        <!-- FORTALEZAS -->
+        <div class="fortalezas">
+          <h4>Fortalezas</h4>
+
+          <ul id="strengthsList"></ul>
+        </div>
+
+        <!-- DEBILIDADES -->
+        <div class="debilidades">
+          <h4>Debilidades</h4>
+
+          <ul id="weaknessesList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
